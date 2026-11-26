@@ -1,14 +1,14 @@
 {
-  "version": "2.3.45",
+  "version": "2.3.46",
   "date": "2026-11-26",
   "notes": {
-    "es": "• Arreglado: Discord iba muy lento con mensajes de tinta invisible en pantalla.\n• Tinta invisible con más partículas y fotos/GIFs como una nube difuminada sin bordes.",
-    "en": "• Fixed: Discord was very slow with invisible-ink messages on screen.\n• Invisible ink with more particles; photos/GIFs become a soft borderless cloud.",
-    "ru": "• Исправлено: Discord сильно тормозил при сообщениях с невидимыми чернилами.\n• Больше частиц; фото и GIF — мягкое облако без краёв."
+    "es": "• Menos consumo de CPU: las partículas de la tinta invisible se mueven unos segundos y luego se quedan quietas.\n• Las barritas de música de la isla ya no hacen redibujar la barra 60 veces por segundo.",
+    "en": "• Lower CPU use: invisible-ink particles drift for a few seconds, then rest.\n• The island's music bars no longer re-render the bar 60 times a second.",
+    "ru": "• Меньше нагрузка на процессор: частицы невидимых чернил двигаются несколько секунд, затем замирают.\n• Полоски музыки на острове больше не перерисовывают панель 60 раз в секунду."
   },
   "files": {
     "patcher.js": {
-      "sha256": "8db2f486fa03e19684f12e0734a0b650181471a507053d0bd155340add88da02",
+      "sha256": "4caab0ae2c52e31af1f25fa93b15a6c646eac37dbb340c8094bb6f9127673d8d",
       "size": 76808
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "6459010c1f30b747108cdeb7902389e0ddb98a2e6b9870c8eecc739beb12940a",
-      "size": 2249633
+      "sha256": "e628b826e3c7ba2492653bbbdd2914adbfc21cecf0837459bedf1c3bc51e373c",
+      "size": 2249795
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
