@@ -1,14 +1,14 @@
 {
-  "version": "2.3.47",
+  "version": "2.3.48",
   "date": "2026-11-26",
   "notes": {
-    "es": "• El Diagnóstico (Ajustes → Rendimiento) mide la CPU y la memoria reales de Discord, con y sin MazsOS, y dice qué se anima sin parar.",
-    "en": "• The Diagnostic (Settings → Performance) measures Discord's real CPU and memory, with and without MazsOS, and lists what keeps animating.",
-    "ru": "• Диагностика (Настройки → Производительность) измеряет реальную нагрузку Discord на процессор и память, с MazsOS и без, и показывает, что анимируется без остановки."
+    "es": "• Con Discord en segundo plano, MazsOS para todas sus animaciones que se repiten: menos CPU, sobre todo en pantallas de 144/240 Hz.\n• (2.3.46–47) Menos CPU con tinta invisible y música, y el Diagnóstico mide la CPU real.",
+    "en": "• With Discord in the background, MazsOS pauses all its looping animations: less CPU, especially on 144/240 Hz screens.\n• (2.3.46–47) Less CPU with invisible ink and music, and the Diagnostic measures real CPU.",
+    "ru": "• Когда Discord в фоне, MazsOS останавливает все повторяющиеся анимации: меньше нагрузка на процессор, особенно на экранах 144/240 Гц.\n• (2.3.46–47) Меньше нагрузка с невидимыми чернилами и музыкой; диагностика измеряет реальную нагрузку."
   },
   "files": {
     "patcher.js": {
-      "sha256": "78fd67d094cd1cabe65468d98bcd300ee1d34c9668796a1c8ff1b92ac59b6edd",
+      "sha256": "f4ba1b239364cec4d3df7472271390b37d7149a980e91822f1db3d5c3671c94e",
       "size": 77033
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "13b706923014d4d58cf83f04fa4f254f2970988229997d9b16bb6b90973999af",
-      "size": 2253487
+      "sha256": "963a300dd4e18ed931ad6e461be1838fad06015087d41e9800d578ebb3850650",
+      "size": 2253957
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
