@@ -1,14 +1,14 @@
 {
-  "version": "2.3.49",
+  "version": "2.3.50",
   "date": "2026-11-26",
   "notes": {
-    "es": "• Tinta invisible: las partículas aterrizan en el mensaje en menos de 3 s, se asientan por partes hasta los 20 s y una parte sigue moviéndose despacio (casi no gasta). Vuelven a aterrizar al pasar el ratón.",
-    "en": "• Invisible ink: particles land on the message within 3 s, settle part by part until 20 s, and some keep drifting slowly (almost free). They land again after you hover.",
-    "ru": "• Невидимые чернила: частицы садятся на сообщение за 3 с, постепенно успокаиваются к 20 с, а часть продолжает медленно двигаться (почти без нагрузки). После наведения садятся снова."
+    "es": "• Tinta invisible: las partículas se mueven 20 s (antes 8) y en los últimos 3 s frenan y aterrizan, no todas a la vez; luego una parte sigue moviéndose despacio.",
+    "en": "• Invisible ink: particles drift for 20 s (was 8) and land during the last 3 s, not all at once; then some keep drifting slowly.",
+    "ru": "• Невидимые чернила: частицы движутся 20 с (было 8) и в последние 3 с плавно садятся, не все сразу; затем часть медленно движется дальше."
   },
   "files": {
     "patcher.js": {
-      "sha256": "aef21117cec40dab74ebc630a27a05b24ad7c3402cad3e887a15ff99ac0967ff",
+      "sha256": "ac26d39adb9277a0d96bc0e94149659c330680d56d3351a5251c57f02d1f9a9e",
       "size": 77033
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "c9620b80020c89d319f6341e1b081886e8b13bb718e2e5cde9734e897c1bb9ea",
-      "size": 2254622
+      "sha256": "53e1c5575f087cec0981e010fa4b9a74891e9b1b197b99492f07a4ee46233e8d",
+      "size": 2254720
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
