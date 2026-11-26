@@ -1,14 +1,14 @@
 {
-  "version": "2.3.44",
+  "version": "2.3.45",
   "date": "2026-11-26",
   "notes": {
-    "es": "• Tinta invisible estilo Telegram: partículas redondas que se mueven, sin bordes.\n• Fotos, GIFs y stickers se destapan solo al pasar el ratón por encima de cada uno.\n• Tiempo en España con AEMET (temperatura y estado del cielo de tu municipio).\n• Las actualizaciones vienen de la nueva página del proyecto.",
-    "en": "• Telegram-style invisible ink: moving round particles, no hard edges.\n• Photos, GIFs and stickers uncover only while you hover each one.\n• Weather in Spain from AEMET (your town's temperature and sky).\n• Updates now come from the project's new page.",
-    "ru": "• Невидимые чернила в стиле Telegram: движущиеся круглые частицы без резких краёв.\n• Фото, GIF и стикеры открываются только при наведении на каждый из них.\n• Погода в Испании от AEMET (температура и небо вашего города).\n• Обновления теперь приходят с новой страницы проекта."
+    "es": "• Arreglado: Discord iba muy lento con mensajes de tinta invisible en pantalla.\n• Tinta invisible con más partículas y fotos/GIFs como una nube difuminada sin bordes.",
+    "en": "• Fixed: Discord was very slow with invisible-ink messages on screen.\n• Invisible ink with more particles; photos/GIFs become a soft borderless cloud.",
+    "ru": "• Исправлено: Discord сильно тормозил при сообщениях с невидимыми чернилами.\n• Больше частиц; фото и GIF — мягкое облако без краёв."
   },
   "files": {
     "patcher.js": {
-      "sha256": "42301689e8f6658fdbb5bed273a535507f2c127c2f00581d1e6ed59838679f79",
+      "sha256": "8db2f486fa03e19684f12e0734a0b650181471a507053d0bd155340add88da02",
       "size": 76808
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "b37399ff723324e666f635826f0b158a37860e016c5403e74c27f1b9288c4fea",
-      "size": 2251294
+      "sha256": "6459010c1f30b747108cdeb7902389e0ddb98a2e6b9870c8eecc739beb12940a",
+      "size": 2249633
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
