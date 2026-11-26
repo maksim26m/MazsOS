@@ -1,14 +1,14 @@
 {
-  "version": "2.3.51",
+  "version": "2.3.52",
   "date": "2026-11-26",
   "notes": {
-    "es": "• Ajustes → Rendimiento → «FPS máximos de MazsOS»: escribe un número para limitar las animaciones de MazsOS.\n• Nuevo interruptor «Parar animaciones en segundo plano».",
-    "en": "• Settings → Performance → «MazsOS max FPS»: type a number to limit MazsOS' animations.\n• New switch «Pause animations in the background».",
-    "ru": "• Настройки → Производительность → «Макс. FPS MazsOS»: введите число, чтобы ограничить анимации MazsOS.\n• Новый переключатель «Пауза анимаций в фоне»."
+    "es": "• Ajustes → Rendimiento solo con las opciones que cambian el rendimiento de verdad (fuera las que medían ~0 %).",
+    "en": "• Settings → Performance only keeps the options that really change performance (the ~0 % ones are gone).",
+    "ru": "• Настройки → Производительность: остались только опции, которые реально влияют на производительность (убраны те, что давали ~0 %)."
   },
   "files": {
     "patcher.js": {
-      "sha256": "5378506884bf0455f1caa43b0dd7296b0c184762f40919b3368ace65e317aa11",
+      "sha256": "cc08bed1122f08a142fc258b9fa1f5aae355fc20dc4cb3a285a610545e83f367",
       "size": 77033
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "ce75e3b174a8d6cd0ee166e802eb124ff24b06d2952193ef77b5093787d85bf1",
-      "size": 2258507
+      "sha256": "1ac910db908b55d1309ec76b3a28fa6ca9097a854c1618bf5bfd842c60c57088",
+      "size": 2254286
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
