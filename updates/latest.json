@@ -1,14 +1,14 @@
 {
-  "version": "2.3.48",
+  "version": "2.3.49",
   "date": "2026-11-26",
   "notes": {
-    "es": "• Con Discord en segundo plano, MazsOS para todas sus animaciones que se repiten: menos CPU, sobre todo en pantallas de 144/240 Hz.\n• (2.3.46–47) Menos CPU con tinta invisible y música, y el Diagnóstico mide la CPU real.",
-    "en": "• With Discord in the background, MazsOS pauses all its looping animations: less CPU, especially on 144/240 Hz screens.\n• (2.3.46–47) Less CPU with invisible ink and music, and the Diagnostic measures real CPU.",
-    "ru": "• Когда Discord в фоне, MazsOS останавливает все повторяющиеся анимации: меньше нагрузка на процессор, особенно на экранах 144/240 Гц.\n• (2.3.46–47) Меньше нагрузка с невидимыми чернилами и музыкой; диагностика измеряет реальную нагрузку."
+    "es": "• Tinta invisible: las partículas aterrizan en el mensaje en menos de 3 s, se asientan por partes hasta los 20 s y una parte sigue moviéndose despacio (casi no gasta). Vuelven a aterrizar al pasar el ratón.",
+    "en": "• Invisible ink: particles land on the message within 3 s, settle part by part until 20 s, and some keep drifting slowly (almost free). They land again after you hover.",
+    "ru": "• Невидимые чернила: частицы садятся на сообщение за 3 с, постепенно успокаиваются к 20 с, а часть продолжает медленно двигаться (почти без нагрузки). После наведения садятся снова."
   },
   "files": {
     "patcher.js": {
-      "sha256": "f4ba1b239364cec4d3df7472271390b37d7149a980e91822f1db3d5c3671c94e",
+      "sha256": "aef21117cec40dab74ebc630a27a05b24ad7c3402cad3e887a15ff99ac0967ff",
       "size": 77033
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "963a300dd4e18ed931ad6e461be1838fad06015087d41e9800d578ebb3850650",
-      "size": 2253957
+      "sha256": "c9620b80020c89d319f6341e1b081886e8b13bb718e2e5cde9734e897c1bb9ea",
+      "size": 2254622
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
