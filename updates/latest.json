@@ -1,14 +1,14 @@
 {
-  "version": "2.3.50",
+  "version": "2.3.51",
   "date": "2026-11-26",
   "notes": {
-    "es": "• Tinta invisible: las partículas se mueven 20 s (antes 8) y en los últimos 3 s frenan y aterrizan, no todas a la vez; luego una parte sigue moviéndose despacio.",
-    "en": "• Invisible ink: particles drift for 20 s (was 8) and land during the last 3 s, not all at once; then some keep drifting slowly.",
-    "ru": "• Невидимые чернила: частицы движутся 20 с (было 8) и в последние 3 с плавно садятся, не все сразу; затем часть медленно движется дальше."
+    "es": "• Ajustes → Rendimiento → «FPS máximos de MazsOS»: escribe un número para limitar las animaciones de MazsOS.\n• Nuevo interruptor «Parar animaciones en segundo plano».",
+    "en": "• Settings → Performance → «MazsOS max FPS»: type a number to limit MazsOS' animations.\n• New switch «Pause animations in the background».",
+    "ru": "• Настройки → Производительность → «Макс. FPS MazsOS»: введите число, чтобы ограничить анимации MazsOS.\n• Новый переключатель «Пауза анимаций в фоне»."
   },
   "files": {
     "patcher.js": {
-      "sha256": "ac26d39adb9277a0d96bc0e94149659c330680d56d3351a5251c57f02d1f9a9e",
+      "sha256": "5378506884bf0455f1caa43b0dd7296b0c184762f40919b3368ace65e317aa11",
       "size": 77033
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "53e1c5575f087cec0981e010fa4b9a74891e9b1b197b99492f07a4ee46233e8d",
-      "size": 2254720
+      "sha256": "ce75e3b174a8d6cd0ee166e802eb124ff24b06d2952193ef77b5093787d85bf1",
+      "size": 2258507
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
