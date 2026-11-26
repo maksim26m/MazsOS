@@ -1,23 +1,23 @@
 {
-  "version": "2.3.46",
+  "version": "2.3.47",
   "date": "2026-11-26",
   "notes": {
-    "es": "• Menos consumo de CPU: las partículas de la tinta invisible se mueven unos segundos y luego se quedan quietas.\n• Las barritas de música de la isla ya no hacen redibujar la barra 60 veces por segundo.",
-    "en": "• Lower CPU use: invisible-ink particles drift for a few seconds, then rest.\n• The island's music bars no longer re-render the bar 60 times a second.",
-    "ru": "• Меньше нагрузка на процессор: частицы невидимых чернил двигаются несколько секунд, затем замирают.\n• Полоски музыки на острове больше не перерисовывают панель 60 раз в секунду."
+    "es": "• El Diagnóstico (Ajustes → Rendimiento) mide la CPU y la memoria reales de Discord, con y sin MazsOS, y dice qué se anima sin parar.",
+    "en": "• The Diagnostic (Settings → Performance) measures Discord's real CPU and memory, with and without MazsOS, and lists what keeps animating.",
+    "ru": "• Диагностика (Настройки → Производительность) измеряет реальную нагрузку Discord на процессор и память, с MazsOS и без, и показывает, что анимируется без остановки."
   },
   "files": {
     "patcher.js": {
-      "sha256": "4caab0ae2c52e31af1f25fa93b15a6c646eac37dbb340c8094bb6f9127673d8d",
-      "size": 76808
+      "sha256": "78fd67d094cd1cabe65468d98bcd300ee1d34c9668796a1c8ff1b92ac59b6edd",
+      "size": 77033
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "e628b826e3c7ba2492653bbbdd2914adbfc21cecf0837459bedf1c3bc51e373c",
-      "size": 2249795
+      "sha256": "13b706923014d4d58cf83f04fa4f254f2970988229997d9b16bb6b90973999af",
+      "size": 2253487
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
