@@ -1,14 +1,14 @@
 {
-  "version": "2.3.53",
+  "version": "2.3.54",
   "date": "2026-11-27",
   "notes": {
-    "es": "• En segundo plano solo se paran las animaciones decorativas; el tiempo de juego, el título de la canción, la letra y los contadores siguen funcionando.",
-    "en": "• In the background only decorative animations pause; game time, the song title, lyrics and counters keep running.",
-    "ru": "• В фоне останавливаются только декоративные анимации; время игры, название песни, текст и счётчики продолжают работать."
+    "es": "• Ya no se congela nada en segundo plano (nueva opción en Rendimiento para hacerlo, desactivada por defecto).\n• Arreglado: el tiempo de juego se reiniciaba en cada partida.",
+    "en": "• Nothing freezes in the background anymore (new Performance option to do it, off by default).\n• Fixed: the game time restarted every match.",
+    "ru": "• В фоне больше ничего не замораживается (новая опция в «Производительности», по умолчанию выключена).\n• Исправлено: время игры сбрасывалось каждый матч."
   },
   "files": {
     "patcher.js": {
-      "sha256": "50bcb8c8917466413a83d6550c248cb8ca26c449523a125a588449f1f0613a78",
+      "sha256": "c566729e843e16024f8e62b0d6211f8c6918358ddd89273877b87d3750e4dfbd",
       "size": 77033
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "93339b562698ae0319eb0cd9656263ea8bc755bf9e7f94804f1fb9f3ce884ce7",
-      "size": 2254346
+      "sha256": "87f18ece2c53b6ef8b515a9cbb8595b3c23028022f36e7bfc3d566d112815cff",
+      "size": 2256842
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
