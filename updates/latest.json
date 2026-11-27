@@ -1,14 +1,14 @@
 {
-  "version": "2.3.52",
-  "date": "2026-11-26",
+  "version": "2.3.53",
+  "date": "2026-11-27",
   "notes": {
-    "es": "• Ajustes → Rendimiento solo con las opciones que cambian el rendimiento de verdad (fuera las que medían ~0 %).",
-    "en": "• Settings → Performance only keeps the options that really change performance (the ~0 % ones are gone).",
-    "ru": "• Настройки → Производительность: остались только опции, которые реально влияют на производительность (убраны те, что давали ~0 %)."
+    "es": "• En segundo plano solo se paran las animaciones decorativas; el tiempo de juego, el título de la canción, la letra y los contadores siguen funcionando.",
+    "en": "• In the background only decorative animations pause; game time, the song title, lyrics and counters keep running.",
+    "ru": "• В фоне останавливаются только декоративные анимации; время игры, название песни, текст и счётчики продолжают работать."
   },
   "files": {
     "patcher.js": {
-      "sha256": "cc08bed1122f08a142fc258b9fa1f5aae355fc20dc4cb3a285a610545e83f367",
+      "sha256": "50bcb8c8917466413a83d6550c248cb8ca26c449523a125a588449f1f0613a78",
       "size": 77033
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "1ac910db908b55d1309ec76b3a28fa6ca9097a854c1618bf5bfd842c60c57088",
-      "size": 2254286
+      "sha256": "93339b562698ae0319eb0cd9656263ea8bc755bf9e7f94804f1fb9f3ce884ce7",
+      "size": 2254346
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
