@@ -1,23 +1,23 @@
 {
-  "version": "2.3.55",
+  "version": "2.3.56",
   "date": "2026-11-30",
   "notes": {
-    "es": "• Wallpaper Engine: en Fondos, botón «Wallpaper Engine». Usa los fondos de vídeo que tienes en Wallpaper Engine (con buscador) y busca más en el Workshop de Steam.",
-    "en": "• Wallpaper Engine: in Wallpapers, «Wallpaper Engine» button. Use the video wallpapers you have in Wallpaper Engine (with search) and find more on the Steam Workshop.",
-    "ru": "• Wallpaper Engine: в «Обоях» кнопка «Wallpaper Engine». Используйте свои видеообои из Wallpaper Engine (с поиском) и ищите новые в Мастерской Steam."
+    "es": "• Wallpaper Engine EN VIVO: cualquier fondo de Wallpaper Engine (también Scene, con partículas y toda su animación) como fondo de MazsOS, con transiciones y cristal. Fondos → Wallpaper Engine → «En vivo». Con ajustes de fluidez, calidad, pausa en segundo plano y sonido.",
+    "en": "• Wallpaper Engine LIVE: any Wallpaper Engine wallpaper (Scene too, with particles and full animation) as your MazsOS wallpaper, with transitions and glass. Wallpapers → Wallpaper Engine → «Live». Settings for smoothness, quality, background pause and sound.",
+    "ru": "• Wallpaper Engine В РЕАЛЬНОМ ВРЕМЕНИ: любые обои Wallpaper Engine (и Scene, с частицами и полной анимацией) как обои MazsOS, с переходами и стеклом. Обои → Wallpaper Engine → «Вживую». Настройки плавности, качества, паузы в фоне и звука."
   },
   "files": {
     "patcher.js": {
-      "sha256": "49856f58f40932dacb781a7b9559ec02ab9016cfa4b0150939e53490139ef4a7",
-      "size": 81380
+      "sha256": "2757776260824cf783d268c3dbb54cbf29df91ae13573fefa0ad94663e4d6123",
+      "size": 86197
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "51d9d8ae8d24d8260d7fe9d5dbd292ecb0987cb3b86e27de914dbcbda06f2fbd",
-      "size": 2271650
+      "sha256": "e69d60af71bc7b71d170446f4be27ac356276bbac5bc848c8a49eae69683b6c8",
+      "size": 2294325
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
