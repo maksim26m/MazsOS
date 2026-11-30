@@ -1,23 +1,23 @@
 {
-  "version": "2.3.54",
-  "date": "2026-11-27",
+  "version": "2.3.55",
+  "date": "2026-11-30",
   "notes": {
-    "es": "• Ya no se congela nada en segundo plano (nueva opción en Rendimiento para hacerlo, desactivada por defecto).\n• Arreglado: el tiempo de juego se reiniciaba en cada partida.",
-    "en": "• Nothing freezes in the background anymore (new Performance option to do it, off by default).\n• Fixed: the game time restarted every match.",
-    "ru": "• В фоне больше ничего не замораживается (новая опция в «Производительности», по умолчанию выключена).\n• Исправлено: время игры сбрасывалось каждый матч."
+    "es": "• Wallpaper Engine: en Fondos, botón «Wallpaper Engine». Usa los fondos de vídeo que tienes en Wallpaper Engine (con buscador) y busca más en el Workshop de Steam.",
+    "en": "• Wallpaper Engine: in Wallpapers, «Wallpaper Engine» button. Use the video wallpapers you have in Wallpaper Engine (with search) and find more on the Steam Workshop.",
+    "ru": "• Wallpaper Engine: в «Обоях» кнопка «Wallpaper Engine». Используйте свои видеообои из Wallpaper Engine (с поиском) и ищите новые в Мастерской Steam."
   },
   "files": {
     "patcher.js": {
-      "sha256": "c566729e843e16024f8e62b0d6211f8c6918358ddd89273877b87d3750e4dfbd",
-      "size": 77033
+      "sha256": "49856f58f40932dacb781a7b9559ec02ab9016cfa4b0150939e53490139ef4a7",
+      "size": 81380
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "87f18ece2c53b6ef8b515a9cbb8595b3c23028022f36e7bfc3d566d112815cff",
-      "size": 2256842
+      "sha256": "51d9d8ae8d24d8260d7fe9d5dbd292ecb0987cb3b86e27de914dbcbda06f2fbd",
+      "size": 2271650
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
