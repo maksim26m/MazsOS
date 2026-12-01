@@ -1,14 +1,14 @@
 {
-  "version": "2.3.59",
+  "version": "2.3.60",
   "date": "2026-12-01",
   "notes": {
-    "es": "• El cristal de Discord se mueve con los fondos de vídeo, GIF y Wallpaper Engine (antes se quedaba parado mientras el borde se movía). Gasta muy poco y se desactiva solo si sale caro.\n• El cristal también sigue Ken Burns y el paralaje.\n• Wallpaper Engine en vivo ya no hace fundido a negro al arrancar.",
-    "en": "• Discord's glass now moves with video, GIF and Wallpaper Engine wallpapers (it used to stay still while the edges moved). Very cheap, and it turns itself off if it isn't.\n• The glass also follows Ken Burns and parallax.\n• Live Wallpaper Engine no longer fades to black while starting.",
-    "ru": "• Стекло Discord теперь движется вместе с видео-, GIF- и живыми обоями (раньше оно стояло, пока края двигались). Почти ничего не тратит и само отключается, если тратит много.\n• Стекло также следует за Ken Burns и параллаксом.\n• Живые обои Wallpaper Engine больше не уходят в чёрный при запуске."
+    "es": "• Análisis de rendimiento más completo: CPU de todo el PC (avisa si es otro programa), procesador y RAM, plugins de Vencord activos, estado del fondo en vivo y del cristal, mensajes con efectos, memoria y últimos avisos de MazsOS. Sin datos personales.",
+    "en": "• More complete performance analysis: whole-PC CPU (tells you if it's another program), processor and RAM, active Vencord plugins, live wallpaper and glass state, messages with effects, memory and MazsOS' last warnings. No personal data.",
+    "ru": "• Более полный анализ производительности: загрузка всего ПК (подскажет, если это другая программа), процессор и ОЗУ, включённые плагины Vencord, состояние живых обоев и стекла, сообщения с эффектами, память и последние предупреждения MazsOS. Без личных данных."
   },
   "files": {
     "patcher.js": {
-      "sha256": "9c816ec0fde7612a59ae45ff3874da5714fae4b478e1d73eaedb83902ac2e9c5",
+      "sha256": "91711910c0d14539cf9294ff0992dd7a84f1862e6da3ee81c53683599cb9134a",
       "size": 89038
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "531941beb7dfa2518b600beb26e9cb05ac81c4b873c74e4e07e99a9f9b9029cc",
-      "size": 2318739
+      "sha256": "a599ffd1ef8088d7455a6d87b4345492535a756d9c5d47870e6123b7b60d6d2e",
+      "size": 2322793
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
