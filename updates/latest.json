@@ -1,23 +1,23 @@
 {
-  "version": "2.3.65",
+  "version": "2.3.66",
   "date": "2026-12-01",
   "notes": {
-    "es": "• Wallpaper Engine: «Ajustes del fondo» con los ajustes propios de cada fondo (colores, opciones…), al momento y recordados.\n• Icono de arriba a la derecha: ajustes avanzados con volumen del fondo (0–100), fluidez, calidad, pausas, reiniciar y abrir Wallpaper Engine.",
-    "en": "• Wallpaper Engine: «Wallpaper settings» with each wallpaper's own settings (colours, options…), applied live and remembered.\n• Top-right icon: advanced settings with wallpaper volume (0–100), smoothness, quality, pausing, restart and open Wallpaper Engine.",
-    "ru": "• Wallpaper Engine: «Настройки обоев» — собственные настройки каждых обоев (цвета, опции…), применяются сразу и запоминаются.\n• Значок справа вверху: расширенные настройки — громкость обоев (0–100), плавность, качество, паузы, перезапуск и открытие Wallpaper Engine."
+    "es": "• «Ajustes en vivo» vuelve a ser como antes.\n• El icono de arriba a la derecha abre los Ajustes avanzados: volumen del fondo, bajar o silenciar en llamadas y con música, opciones propias del fondo, imagen y herramientas.",
+    "en": "• «Live settings» is back to how it was.\n• The top-right icon opens Advanced settings: wallpaper volume, lower or mute during calls and music, the wallpaper's own options, picture and tools.",
+    "ru": "• «Настройки вживую» снова как раньше.\n• Значок справа вверху открывает расширенные настройки: громкость обоев, тише или без звука во время звонков и музыки, собственные параметры обоев, изображение и инструменты."
   },
   "files": {
     "patcher.js": {
-      "sha256": "f966a3b315a9040daa8b36a343925411b7b7dc8eb40afbb9b4da3eae3225314a",
-      "size": 97133
+      "sha256": "9ca12bc3d5a6f6f930e87d836f8a8f3a93b0e50fb0e13bcf7350cc631c7c3484",
+      "size": 97233
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "1ebd3fcd02b9d4744348b949e675a4414618c315997a4a502e3f282c3a3944b4",
-      "size": 2331894
+      "sha256": "2af5f8851cc3f31f60ebb5289e9167530de1698505a398a925b2c1a2340a0359",
+      "size": 2340173
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
