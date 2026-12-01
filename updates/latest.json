@@ -1,23 +1,23 @@
 {
-  "version": "2.3.57",
+  "version": "2.3.58",
   "date": "2026-12-01",
   "notes": {
-    "es": "• Wallpaper Engine es ahora un apartado de Fondos: tus fondos y un buscador propio del Workshop (tipos, 4K, tendencia, populares…). «Conseguir y poner en vivo»: te suscribes en Steam y se pone en vivo solo al descargarse.\n• Arreglado el fondo en vivo pixelado al volver a Discord.",
-    "en": "• Wallpaper Engine is now a section of Wallpapers: your wallpapers plus MazsOS' own Workshop search (types, 4K, trending, popular…). «Get and show live»: subscribe on Steam and it goes live by itself once downloaded.\n• Fixed the pixelated live wallpaper when coming back to Discord.",
-    "ru": "• Wallpaper Engine теперь раздел «Обоев»: ваши обои и собственный поиск по Мастерской (типы, 4K, популярное…). «Получить и включить»: подпишитесь в Steam — после загрузки обои включатся сами.\n• Исправлены пикселизированные живые обои при возврате в Discord."
+    "es": "• Tinta invisible: solo se destapa al pasar el ratón por la propia tinta, no por el resto del mensaje. Y ya no ralentiza el chat.\n• Wallpaper Engine en segundo plano: sin icono en la barra de tareas.\n• Arreglado el cristal de Discord que se ponía negro con el fondo en vivo.\n• Al cambiar de fondo con Discord abierto, la animación se ve también en Discord.",
+    "en": "• Invisible ink: it only uncovers under the pointer over the ink itself, not the rest of the message. And it no longer slows the chat down.\n• Wallpaper Engine runs in the background: no taskbar icon.\n• Fixed Discord's glass turning black with a live wallpaper.\n• Changing wallpaper with Discord open now animates on Discord too.",
+    "ru": "• Невидимые чернила: открываются только при наведении на сами чернила, а не на всё сообщение. И больше не тормозят чат.\n• Wallpaper Engine работает в фоне: без значка на панели задач.\n• Исправлено почернение стекла Discord с живыми обоями.\n• Смена обоев при открытом Discord теперь анимируется и в Discord."
   },
   "files": {
     "patcher.js": {
-      "sha256": "21c3e9165b384f46d24f21da2b9efacca28be378bc208382aff4a5f75a3e7ffa",
-      "size": 86661
+      "sha256": "535522fd8ea61e029bf141322dd555cb8a06f6fa60997e478922f801c300e61f",
+      "size": 89038
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "58c7ea7fd8b06ae2ff356b58ca19994b26305c46eea25d0d623c9bca81ecac7e",
-      "size": 2313775
+      "sha256": "7db0c6be23ca09bf5b4576690b071da53b18b16c8ba85fd850b67bc5c0b4fb71",
+      "size": 2315653
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
