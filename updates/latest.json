@@ -1,14 +1,14 @@
 {
-  "version": "2.3.66",
+  "version": "2.3.67",
   "date": "2026-12-01",
   "notes": {
-    "es": "• «Ajustes en vivo» vuelve a ser como antes.\n• El icono de arriba a la derecha abre los Ajustes avanzados: volumen del fondo, bajar o silenciar en llamadas y con música, opciones propias del fondo, imagen y herramientas.",
-    "en": "• «Live settings» is back to how it was.\n• The top-right icon opens Advanced settings: wallpaper volume, lower or mute during calls and music, the wallpaper's own options, picture and tools.",
-    "ru": "• «Настройки вживую» снова как раньше.\n• Значок справа вверху открывает расширенные настройки: громкость обоев, тише или без звука во время звонков и музыки, собственные параметры обоев, изображение и инструменты."
+    "es": "• Ajustes avanzados → Imagen: brillo, contraste, saturación, tono, nitidez y desenfoque para cada fondo en vivo.\n• Botón para pausar o reanudar el fondo.\n• Todo lo nuevo de Wallpaper Engine se cierra con animación.",
+    "en": "• Advanced settings → Picture: brightness, contrast, saturation, hue, sharpness and blur for each live wallpaper.\n• A button to pause or resume the wallpaper.\n• Everything new in Wallpaper Engine closes with an animation.",
+    "ru": "• Расширенные настройки → Изображение: яркость, контраст, насыщенность, оттенок, резкость и размытие для каждых живых обоев.\n• Кнопка паузы и продолжения обоев.\n• Всё новое в Wallpaper Engine закрывается с анимацией."
   },
   "files": {
     "patcher.js": {
-      "sha256": "9ca12bc3d5a6f6f930e87d836f8a8f3a93b0e50fb0e13bcf7350cc631c7c3484",
+      "sha256": "9cb1138e31b658ad22df215408daabdfefde702ab25aaf6091ec33f7ae65583a",
       "size": 97233
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "2af5f8851cc3f31f60ebb5289e9167530de1698505a398a925b2c1a2340a0359",
-      "size": 2340173
+      "sha256": "0c47a717c950c71f912d4cfcac2d847752c76ff386148a225f2a2380fa7ab9d4",
+      "size": 2346836
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
