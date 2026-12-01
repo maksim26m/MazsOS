@@ -1,23 +1,23 @@
 {
-  "version": "2.3.63",
+  "version": "2.3.64",
   "date": "2026-12-01",
   "notes": {
-    "es": "• Cristal en movimiento más fluido con Wallpaper Engine en vivo: sin mini pausas. Las comprobaciones del fondo en vivo ahora casi no gastan.",
-    "en": "• Smoother moving glass with live Wallpaper Engine: no more tiny pauses. The live wallpaper's checks now cost next to nothing.",
-    "ru": "• Движущееся стекло с живыми обоями Wallpaper Engine стало плавнее: без микропауз. Проверки живых обоев теперь почти ничего не стоят."
+    "es": "• Wallpaper Engine en vivo ya no pausa el fondo de tu escritorio de Windows. «Ahorrar gráfica en pausa» ahora cierra solo la ventana del fondo en vivo tras 20 s en pausa.",
+    "en": "• Live Wallpaper Engine no longer pauses your Windows desktop wallpaper. «Save GPU while paused» now only closes the live wallpaper's window after 20 s paused.",
+    "ru": "• Живые обои Wallpaper Engine больше не ставят на паузу обои рабочего стола Windows. «Экономить видеокарту на паузе» теперь закрывает только окно живых обоев после 20 с паузы."
   },
   "files": {
     "patcher.js": {
-      "sha256": "12f2088dce74ad560d2fdada0dcbabe7f59f772b2890f4d524facbbd75f14f37",
-      "size": 93794
+      "sha256": "3c692818010dd3502b299914970d750f2939902889bc14f4e1f8493f4554100f",
+      "size": 93788
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "a2ed17f09cbc698e3aab3ac581bf4fdcd04fd19ba4682c97d86ecbf93517b938",
-      "size": 2322830
+      "sha256": "4c4a4c8f501aa478bc6152178ebbe8aa2d3b4e805b237eecafa02789db891ca1",
+      "size": 2323956
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
