@@ -1,14 +1,14 @@
 {
-  "version": "2.3.58",
+  "version": "2.3.59",
   "date": "2026-12-01",
   "notes": {
-    "es": "• Tinta invisible: solo se destapa al pasar el ratón por la propia tinta, no por el resto del mensaje. Y ya no ralentiza el chat.\n• Wallpaper Engine en segundo plano: sin icono en la barra de tareas.\n• Arreglado el cristal de Discord que se ponía negro con el fondo en vivo.\n• Al cambiar de fondo con Discord abierto, la animación se ve también en Discord.",
-    "en": "• Invisible ink: it only uncovers under the pointer over the ink itself, not the rest of the message. And it no longer slows the chat down.\n• Wallpaper Engine runs in the background: no taskbar icon.\n• Fixed Discord's glass turning black with a live wallpaper.\n• Changing wallpaper with Discord open now animates on Discord too.",
-    "ru": "• Невидимые чернила: открываются только при наведении на сами чернила, а не на всё сообщение. И больше не тормозят чат.\n• Wallpaper Engine работает в фоне: без значка на панели задач.\n• Исправлено почернение стекла Discord с живыми обоями.\n• Смена обоев при открытом Discord теперь анимируется и в Discord."
+    "es": "• El cristal de Discord se mueve con los fondos de vídeo, GIF y Wallpaper Engine (antes se quedaba parado mientras el borde se movía). Gasta muy poco y se desactiva solo si sale caro.\n• El cristal también sigue Ken Burns y el paralaje.\n• Wallpaper Engine en vivo ya no hace fundido a negro al arrancar.",
+    "en": "• Discord's glass now moves with video, GIF and Wallpaper Engine wallpapers (it used to stay still while the edges moved). Very cheap, and it turns itself off if it isn't.\n• The glass also follows Ken Burns and parallax.\n• Live Wallpaper Engine no longer fades to black while starting.",
+    "ru": "• Стекло Discord теперь движется вместе с видео-, GIF- и живыми обоями (раньше оно стояло, пока края двигались). Почти ничего не тратит и само отключается, если тратит много.\n• Стекло также следует за Ken Burns и параллаксом.\n• Живые обои Wallpaper Engine больше не уходят в чёрный при запуске."
   },
   "files": {
     "patcher.js": {
-      "sha256": "535522fd8ea61e029bf141322dd555cb8a06f6fa60997e478922f801c300e61f",
+      "sha256": "9c816ec0fde7612a59ae45ff3874da5714fae4b478e1d73eaedb83902ac2e9c5",
       "size": 89038
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "7db0c6be23ca09bf5b4576690b071da53b18b16c8ba85fd850b67bc5c0b4fb71",
-      "size": 2315653
+      "sha256": "531941beb7dfa2518b600beb26e9cb05ac81c4b873c74e4e07e99a9f9b9029cc",
+      "size": 2318739
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
