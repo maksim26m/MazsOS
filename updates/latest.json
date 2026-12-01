@@ -1,22 +1,22 @@
 {
-  "version": "2.3.61",
+  "version": "2.3.62",
   "date": "2026-12-01",
   "notes": {
-    "es": "• Arreglado el cristal en movimiento que mostraba el fondo estirado y descolocado con Discord abierto.\n• Wallpaper Engine en vivo más seguro al pausar y reanudar.",
-    "en": "• Fixed the moving glass showing the wallpaper stretched and out of place with Discord open.\n• Live Wallpaper Engine is safer when pausing and resuming.",
-    "ru": "• Исправлено движущееся стекло, показывавшее обои растянутыми и смещёнными при открытом Discord.\n• Живые обои Wallpaper Engine надёжнее при паузе и возобновлении."
+    "es": "• Wallpaper Engine en vivo: desactivar «Sonido del fondo» ahora sí lo silencia (también en el mezclador de Windows).",
+    "en": "• Live Wallpaper Engine: turning «Wallpaper sound» off now really mutes it (in Windows' volume mixer too).",
+    "ru": "• Живые обои Wallpaper Engine: выключение «Звука обоев» теперь действительно их заглушает (и в микшере громкости Windows)."
   },
   "files": {
     "patcher.js": {
-      "sha256": "8fc6d7367e55f90c794971b2d8e8b4276a70278cf1b33a3d9e4415c4f805105d",
-      "size": 89148
+      "sha256": "3e89ff101abc3e6e864021bca2520e3b8bbbd64302fef83ceb978eddc39a06b9",
+      "size": 93794
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "9f091f96512fe1c7abe26e9984654e651ae1d9c0cee1c7cef94f36b32766f80f",
+      "sha256": "544efb463a79be6d76773bb21cc0363f312f4f0d5d9add3b5d0388aca8059716",
       "size": 2322349
     },
     "renderer.css": {
