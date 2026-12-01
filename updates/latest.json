@@ -1,23 +1,23 @@
 {
-  "version": "2.3.64",
+  "version": "2.3.65",
   "date": "2026-12-01",
   "notes": {
-    "es": "• Wallpaper Engine en vivo ya no pausa el fondo de tu escritorio de Windows. «Ahorrar gráfica en pausa» ahora cierra solo la ventana del fondo en vivo tras 20 s en pausa.",
-    "en": "• Live Wallpaper Engine no longer pauses your Windows desktop wallpaper. «Save GPU while paused» now only closes the live wallpaper's window after 20 s paused.",
-    "ru": "• Живые обои Wallpaper Engine больше не ставят на паузу обои рабочего стола Windows. «Экономить видеокарту на паузе» теперь закрывает только окно живых обоев после 20 с паузы."
+    "es": "• Wallpaper Engine: «Ajustes del fondo» con los ajustes propios de cada fondo (colores, opciones…), al momento y recordados.\n• Icono de arriba a la derecha: ajustes avanzados con volumen del fondo (0–100), fluidez, calidad, pausas, reiniciar y abrir Wallpaper Engine.",
+    "en": "• Wallpaper Engine: «Wallpaper settings» with each wallpaper's own settings (colours, options…), applied live and remembered.\n• Top-right icon: advanced settings with wallpaper volume (0–100), smoothness, quality, pausing, restart and open Wallpaper Engine.",
+    "ru": "• Wallpaper Engine: «Настройки обоев» — собственные настройки каждых обоев (цвета, опции…), применяются сразу и запоминаются.\n• Значок справа вверху: расширенные настройки — громкость обоев (0–100), плавность, качество, паузы, перезапуск и открытие Wallpaper Engine."
   },
   "files": {
     "patcher.js": {
-      "sha256": "3c692818010dd3502b299914970d750f2939902889bc14f4e1f8493f4554100f",
-      "size": 93788
+      "sha256": "f966a3b315a9040daa8b36a343925411b7b7dc8eb40afbb9b4da3eae3225314a",
+      "size": 97133
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "4c4a4c8f501aa478bc6152178ebbe8aa2d3b4e805b237eecafa02789db891ca1",
-      "size": 2323956
+      "sha256": "1ebd3fcd02b9d4744348b949e675a4414618c315997a4a502e3f282c3a3944b4",
+      "size": 2331894
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
