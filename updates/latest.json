@@ -1,14 +1,14 @@
 {
-  "version": "2.3.62",
+  "version": "2.3.63",
   "date": "2026-12-01",
   "notes": {
-    "es": "• Wallpaper Engine en vivo: desactivar «Sonido del fondo» ahora sí lo silencia (también en el mezclador de Windows).",
-    "en": "• Live Wallpaper Engine: turning «Wallpaper sound» off now really mutes it (in Windows' volume mixer too).",
-    "ru": "• Живые обои Wallpaper Engine: выключение «Звука обоев» теперь действительно их заглушает (и в микшере громкости Windows)."
+    "es": "• Cristal en movimiento más fluido con Wallpaper Engine en vivo: sin mini pausas. Las comprobaciones del fondo en vivo ahora casi no gastan.",
+    "en": "• Smoother moving glass with live Wallpaper Engine: no more tiny pauses. The live wallpaper's checks now cost next to nothing.",
+    "ru": "• Движущееся стекло с живыми обоями Wallpaper Engine стало плавнее: без микропауз. Проверки живых обоев теперь почти ничего не стоят."
   },
   "files": {
     "patcher.js": {
-      "sha256": "3e89ff101abc3e6e864021bca2520e3b8bbbd64302fef83ceb978eddc39a06b9",
+      "sha256": "12f2088dce74ad560d2fdada0dcbabe7f59f772b2890f4d524facbbd75f14f37",
       "size": 93794
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "544efb463a79be6d76773bb21cc0363f312f4f0d5d9add3b5d0388aca8059716",
-      "size": 2322349
+      "sha256": "a2ed17f09cbc698e3aab3ac581bf4fdcd04fd19ba4682c97d86ecbf93517b938",
+      "size": 2322830
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
