@@ -1,14 +1,14 @@
 {
-  "version": "2.3.67",
-  "date": "2026-12-01",
+  "version": "2.3.68",
+  "date": "2026-12-02",
   "notes": {
-    "es": "• Ajustes avanzados → Imagen: brillo, contraste, saturación, tono, nitidez y desenfoque para cada fondo en vivo.\n• Botón para pausar o reanudar el fondo.\n• Todo lo nuevo de Wallpaper Engine se cierra con animación.",
-    "en": "• Advanced settings → Picture: brightness, contrast, saturation, hue, sharpness and blur for each live wallpaper.\n• A button to pause or resume the wallpaper.\n• Everything new in Wallpaper Engine closes with an animation.",
-    "ru": "• Расширенные настройки → Изображение: яркость, контраст, насыщенность, оттенок, резкость и размытие для каждых живых обоев.\n• Кнопка паузы и продолжения обоев.\n• Всё новое в Wallpaper Engine закрывается с анимацией."
+    "es": "• Arreglado: al volver a abrir Discord, el fondo de Wallpaper Engine en vivo se cambiaba por otro. Ahora se queda y vuelve solo.",
+    "en": "• Fixed: reopening Discord replaced the live Wallpaper Engine wallpaper with another one. It now stays and comes back live by itself.",
+    "ru": "• Исправлено: при повторном открытии Discord живые обои Wallpaper Engine заменялись другими. Теперь они остаются и сами включаются снова."
   },
   "files": {
     "patcher.js": {
-      "sha256": "9cb1138e31b658ad22df215408daabdfefde702ab25aaf6091ec33f7ae65583a",
+      "sha256": "440d2a25a843fdde110df684709c2f5235f4a9750bf18c218b67aa8e9050b79f",
       "size": 97233
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "0c47a717c950c71f912d4cfcac2d847752c76ff386148a225f2a2380fa7ab9d4",
-      "size": 2346836
+      "sha256": "3722fb73c8e167ab9a73e7f3eb1379416bcdbeb09a19e765abeaa7fc7722b308",
+      "size": 2346861
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
