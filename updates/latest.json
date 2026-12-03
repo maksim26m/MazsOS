@@ -1,23 +1,23 @@
 {
-  "version": "2.3.69",
+  "version": "2.3.70",
   "date": "2026-12-03",
   "notes": {
-    "es": "• Volumen del fondo en vivo: ahora se mantiene todo el rato (antes se perdía si el fondo empezaba a sonar más tarde).\n• Ajustes avanzados → Sonido muestra lo que Windows tiene del sonido de Wallpaper Engine.",
-    "en": "• Live wallpaper volume: now kept the whole time (it used to be lost if the wallpaper started making sound later).\n• Advanced settings → Sound shows what Windows has of Wallpaper Engine's sound.",
-    "ru": "• Громкость живых обоев теперь держится всё время (раньше терялась, если звук начинался позже).\n• Расширенные настройки → Звук показывают, что Windows видит из звука Wallpaper Engine."
+    "es": "• Wallpaper Engine en vivo: la música se desvanece al salir de Discord y vuelve suavemente al regresar. Al cerrar Discord se desvanece y se cierra limpio.\n• «Ahorrar gráfica en pausa» espera 3 minutos: si vuelves antes, el fondo no se reinicia.",
+    "en": "• Live Wallpaper Engine: the music fades out when you leave Discord and back in when you return. Closing Discord fades it and closes cleanly.\n• «Save GPU while paused» waits 3 minutes: come back sooner and the wallpaper doesn't restart.",
+    "ru": "• Живые обои Wallpaper Engine: музыка плавно затихает, когда вы уходите из Discord, и плавно возвращается. При закрытии Discord затихает и аккуратно закрывается.\n• «Экономить видеокарту на паузе» ждёт 3 минуты: если вернуться раньше, обои не перезапускаются."
   },
   "files": {
     "patcher.js": {
-      "sha256": "01933ee26bfdff821c4cf93dec9c464cf383de3f15d0252441ba2e312eec63d7",
-      "size": 100324
+      "sha256": "61c39e944a0b1ba295b02c0171286d3f8e511a41849510d608004c9cf3826e18",
+      "size": 102918
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "09d0e8dfc523a497932d9d2f3ee5ad1c3b7f18814f2e0475283df7b7db5987b2",
-      "size": 2349308
+      "sha256": "16f5b6629802ae718990ea4079b794e03b88c59044694b037d8ad63d1e01b98d",
+      "size": 2349459
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
