@@ -1,22 +1,22 @@
 {
-  "version": "2.3.70",
+  "version": "2.3.71",
   "date": "2026-12-03",
   "notes": {
-    "es": "• Wallpaper Engine en vivo: la música se desvanece al salir de Discord y vuelve suavemente al regresar. Al cerrar Discord se desvanece y se cierra limpio.\n• «Ahorrar gráfica en pausa» espera 3 minutos: si vuelves antes, el fondo no se reinicia.",
-    "en": "• Live Wallpaper Engine: the music fades out when you leave Discord and back in when you return. Closing Discord fades it and closes cleanly.\n• «Save GPU while paused» waits 3 minutes: come back sooner and the wallpaper doesn't restart.",
-    "ru": "• Живые обои Wallpaper Engine: музыка плавно затихает, когда вы уходите из Discord, и плавно возвращается. При закрытии Discord затихает и аккуратно закрывается.\n• «Экономить видеокарту на паузе» ждёт 3 минуты: если вернуться раньше, обои не перезапускаются."
+    "es": "• Wallpaper Engine en vivo: el control del volumen y del sonido (desvanecer al salir de Discord) ahora usa una pequeña librería ya compilada, en vez de compilar código en tu PC (lo que el antivirus podía bloquear).",
+    "en": "• Live Wallpaper Engine: volume and sound control (fading when you leave Discord) now uses a small precompiled library instead of compiling code on your PC (which antivirus could block).",
+    "ru": "• Живые обои Wallpaper Engine: управление громкостью и звуком (затухание при выходе из Discord) теперь использует небольшую заранее скомпилированную библиотеку вместо компиляции кода на вашем ПК (что мог блокировать антивирус)."
   },
   "files": {
     "patcher.js": {
-      "sha256": "61c39e944a0b1ba295b02c0171286d3f8e511a41849510d608004c9cf3826e18",
-      "size": 102918
+      "sha256": "9a96ba79d37b71ba33022330c15522921be93496e77e6a05b7ee58649dab0673",
+      "size": 119307
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "16f5b6629802ae718990ea4079b794e03b88c59044694b037d8ad63d1e01b98d",
+      "sha256": "ae1b73342feb22374672b830c5820d4492e2031a65fa7dc1ada6062a435b88ba",
       "size": 2349459
     },
     "renderer.css": {
