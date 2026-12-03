@@ -1,23 +1,23 @@
 {
-  "version": "2.3.68",
-  "date": "2026-12-02",
+  "version": "2.3.69",
+  "date": "2026-12-03",
   "notes": {
-    "es": "• Arreglado: al volver a abrir Discord, el fondo de Wallpaper Engine en vivo se cambiaba por otro. Ahora se queda y vuelve solo.",
-    "en": "• Fixed: reopening Discord replaced the live Wallpaper Engine wallpaper with another one. It now stays and comes back live by itself.",
-    "ru": "• Исправлено: при повторном открытии Discord живые обои Wallpaper Engine заменялись другими. Теперь они остаются и сами включаются снова."
+    "es": "• Volumen del fondo en vivo: ahora se mantiene todo el rato (antes se perdía si el fondo empezaba a sonar más tarde).\n• Ajustes avanzados → Sonido muestra lo que Windows tiene del sonido de Wallpaper Engine.",
+    "en": "• Live wallpaper volume: now kept the whole time (it used to be lost if the wallpaper started making sound later).\n• Advanced settings → Sound shows what Windows has of Wallpaper Engine's sound.",
+    "ru": "• Громкость живых обоев теперь держится всё время (раньше терялась, если звук начинался позже).\n• Расширенные настройки → Звук показывают, что Windows видит из звука Wallpaper Engine."
   },
   "files": {
     "patcher.js": {
-      "sha256": "440d2a25a843fdde110df684709c2f5235f4a9750bf18c218b67aa8e9050b79f",
-      "size": 97233
+      "sha256": "01933ee26bfdff821c4cf93dec9c464cf383de3f15d0252441ba2e312eec63d7",
+      "size": 100324
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "3722fb73c8e167ab9a73e7f3eb1379416bcdbeb09a19e765abeaa7fc7722b308",
-      "size": 2346861
+      "sha256": "09d0e8dfc523a497932d9d2f3ee5ad1c3b7f18814f2e0475283df7b7db5987b2",
+      "size": 2349308
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
