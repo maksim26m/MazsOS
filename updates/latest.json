@@ -1,22 +1,22 @@
 {
-  "version": "2.3.80",
+  "version": "2.3.81",
   "date": "2026-12-04",
   "notes": {
-    "es": "• La isla de fuera sale por defecto en el sitio y tamaño exactos de la de Discord\n• Al pasar el ratón se abre como en Discord: música, llamada, temporizador y chats\n• Botón nuevo (lápiz): muévela como una ventana y estírala desde las esquinas",
-    "en": "• The outside island starts at the exact spot and size of the one in Discord\n• Hovering it opens it like in Discord: music, call, timer and chats\n• New pencil button: move it like a window and stretch it from the corners",
-    "ru": "• Остров вне Discord по умолчанию стоит точно там же и того же размера, что и в Discord\n• При наведении открывается как в Discord: музыка, звонок, таймер и чаты\n• Новая кнопка-карандаш: двигайте его как окно и растягивайте за углы"
+    "es": "• Arreglado: con la isla fuera de Discord, a veces no funcionaban los clics (micro, compartir pantalla...)\n• La isla de fuera solo coge el ratón justo encima de ella; en lo demás los clics pasan siempre\n• Mover o estirar la isla ya no se queda enganchado si sueltas fuera",
+    "en": "• Fixed: with the outside island on, clicks sometimes didn't work (mic, screen share...)\n• The outside island only takes the mouse right on top of it; everywhere else clicks always go through\n• Moving or stretching the island no longer gets stuck if you let go outside it",
+    "ru": "• Исправлено: с островом вне Discord иногда не работали клики (микрофон, демонстрация экрана...)\n• Остров вне Discord берёт мышь только прямо над собой; в остальных местах клики всегда проходят\n• Перемещение и растягивание острова больше не залипает, если отпустить кнопку снаружи"
   },
   "files": {
     "patcher.js": {
-      "sha256": "18898565e27f5ee16309c07ca07d35f5794e0f8bb508ad27442a850ef5f597ac",
-      "size": 427210
+      "sha256": "1bc24820b72ca0b5ff78ede048ac43b32502892490b89ff3835c7441f27b5099",
+      "size": 427350
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "6ec7eb370fdc0ef3ca92781a9205a0e6678845ffec4d5e93e9601ed62b29151c",
+      "sha256": "1c22fd05967057c91f5c0da0ab53eead48cfa7e2b1a3e61479ecc3dfc270b3be",
       "size": 2370747
     },
     "renderer.css": {
