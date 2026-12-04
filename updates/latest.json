@@ -1,14 +1,14 @@
 {
-  "version": "2.3.73",
-  "date": "2026-12-03",
+  "version": "2.3.74",
+  "date": "2026-12-04",
   "notes": {
-    "es": "• Ajustes avanzados → Sonido → «Música en segundo plano»: la música del fondo sigue sonando aunque salgas de Discord.",
-    "en": "• Advanced settings → Sound → «Music in the background»: the wallpaper's music keeps playing when you leave Discord.",
-    "ru": "• Расширенные настройки → Звук → «Музыка в фоне»: музыка обоев продолжает играть, даже если вы ушли из Discord."
+    "es": "• Arreglado: no se podía mover la ventana de Discord arrastrando la barra de arriba.",
+    "en": "• Fixed: the Discord window couldn't be moved by dragging the top bar.",
+    "ru": "• Исправлено: окно Discord нельзя было перетащить за верхнюю панель."
   },
   "files": {
     "patcher.js": {
-      "sha256": "5da4b6e61add6162ee969a2cbfb45b510e7d49dfa637905204af391181198873",
+      "sha256": "a20e157a4de1b2ea71e430c3fecfe74d188c27f801f44a3dad14324639d92c94",
       "size": 127847
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "c3d274a5c8fb5e729b9b2b6e6b2cbfc151901251a2d7d34b7fdf9bebf3e9a9c9",
-      "size": 2350848
+      "sha256": "16ba6169e55576229ae1b9da7ea43f090998e540643f853ca5fe1caf3f543958",
+      "size": 2351183
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
