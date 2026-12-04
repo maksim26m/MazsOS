@@ -1,22 +1,22 @@
 {
-  "version": "2.3.77",
+  "version": "2.3.78",
   "date": "2026-12-04",
   "notes": {
-    "es": "• Nueva: isla fuera de Discord (Ajustes → Barra de estado → Fuera de Discord). Sale encima de juegos y otras apps cuando Discord no está delante: hora, música con letra, llamada (quién habla) y mensajes.\n• Nunca quita el foco ni los clics: puedes jugar a Fortnite y sigue ahí.\n• Deja el ratón 3 segundos encima y arrástrala a donde quieras. Con el cursor oculto en un juego no se activa.\n• En Fortnite usa «Pantalla completa en ventana».",
-    "en": "• New: island outside Discord (Settings → Status bar → Outside Discord). It shows on top of games and other apps while Discord isn't in front: time, music with lyrics, call (who is talking) and messages.\n• It never takes the focus or your clicks: play Fortnite and it stays there.\n• Rest the mouse on it for 3 seconds and drag it anywhere. With the cursor hidden in a game it never triggers.\n• In Fortnite use \"Windowed fullscreen\".",
-    "ru": "• Новое: остров вне Discord (Настройки → Строка состояния → Вне Discord). Показывается поверх игр и приложений, когда Discord не на переднем плане: время, музыка с текстом, звонок (кто говорит) и сообщения.\n• Никогда не забирает фокус и клики: играйте в Fortnite, он остаётся на месте.\n• Задержите мышь на нём 3 секунды и перетащите куда угодно. Со скрытым курсором в игре это не срабатывает.\n• В Fortnite выберите «Оконный полноэкранный»."
+    "es": "• Arreglado el error «A JavaScript error occurred in the main process» al activar la isla fuera de Discord.\n• Si el antivirus frena al principio el ayudante del cursor, MazsOS lo vuelve a intentar solo.",
+    "en": "• Fixed the «A JavaScript error occurred in the main process» error when turning on the island outside Discord.\n• If the antivirus holds the cursor helper back at first, MazsOS tries again by itself.",
+    "ru": "• Исправлена ошибка «A JavaScript error occurred in the main process» при включении острова вне Discord.\n• Если антивирус сначала задерживает помощник курсора, MazsOS сам пробует снова."
   },
   "files": {
     "patcher.js": {
-      "sha256": "c266de753c08ba33f369a0140daa1d751048d82a0a43fc4ef988dfcbe211d513",
-      "size": 167812
+      "sha256": "2985bf01df056b02089f2c7af2dd7d8eb7bdd93dac227ea7dac26d1c2638e3da",
+      "size": 168176
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "538779980986e0e4d84add65dcb4aee1205d9b54c0d57ab6c4cbb7d12adf16da",
+      "sha256": "a0fbe48065561e342c344dd82719f0e3f935df856935ec12e5a35ec44f080e3d",
       "size": 2365658
     },
     "renderer.css": {
