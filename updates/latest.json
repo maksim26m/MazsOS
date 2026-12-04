@@ -1,23 +1,23 @@
 {
-  "version": "2.3.82",
+  "version": "2.3.83",
   "date": "2026-12-04",
   "notes": {
-    "es": "• Arreglado: los botones (micro, compartir pantalla...) no iban al pulsar en el centro\n• Solo los huecos vacíos de la barra de arriba mueven la ventana; todo lo demás se puede pulsar",
-    "en": "• Fixed: buttons (mic, screen share...) didn't work when clicked in the middle\n• Only the empty parts of the top bar move the window; everything else can be clicked",
-    "ru": "• Исправлено: кнопки (микрофон, демонстрация экрана...) не нажимались по центру\n• Окно двигают только пустые места верхней панели; всё остальное нажимается"
+    "es": "• Buscador mucho más listo: opciones de MazsOS, ajustes de Discord y plugins de Vencord\n• Palabras en cualquier orden, en 3 idiomas, sinónimos y pequeñas faltas\n• Al elegir una opción se abre en su sitio y brilla\n• Las ventanas vuelven a su tamaño al poner Discord en grande otra vez",
+    "en": "• Much smarter search: MazsOS options, Discord settings and Vencord plugins\n• Words in any order, 3 languages, synonyms and small typos\n• Picking an option opens it in place and makes it glow\n• Windows go back to their size when Discord is big again",
+    "ru": "• Гораздо более умный поиск: настройки MazsOS, Discord и плагины Vencord\n• Слова в любом порядке, 3 языка, синонимы и мелкие опечатки\n• Выбранная настройка открывается на месте и подсвечивается\n• Окна возвращают свой размер, когда Discord снова большой"
   },
   "files": {
     "patcher.js": {
-      "sha256": "6136ca1b010275e983a2890a342d9d983065acce5effe9a50097fcbf646aa962",
-      "size": 428258
+      "sha256": "87b2c43cd8c168b7641e31cac772810477aa870192a955a0cf0c944da3ad7f2e",
+      "size": 429047
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "03f380182e5f25c027c9d4ab7ce0924fb4d120175ba0b7d24b413fc5de24f1a5",
-      "size": 2371821
+      "sha256": "7a422f8f5d2c3953b017843fb6b84518cfc289b806b0cfa56721c741c072a0dd",
+      "size": 2418424
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
