@@ -1,23 +1,23 @@
 {
-  "version": "2.3.78",
+  "version": "2.3.79",
   "date": "2026-12-04",
   "notes": {
-    "es": "• Arreglado el error «A JavaScript error occurred in the main process» al activar la isla fuera de Discord.\n• Si el antivirus frena al principio el ayudante del cursor, MazsOS lo vuelve a intentar solo.",
-    "en": "• Fixed the «A JavaScript error occurred in the main process» error when turning on the island outside Discord.\n• If the antivirus holds the cursor helper back at first, MazsOS tries again by itself.",
-    "ru": "• Исправлена ошибка «A JavaScript error occurred in the main process» при включении острова вне Discord.\n• Если антивирус сначала задерживает помощник курсора, MazsOS сам пробует снова."
+    "es": "• La isla fuera de Discord es ahora la misma que la de la barra: mismo diseño, letra en karaoke con tu estilo, fondo de la portada, juego, llamada, canal y reloj.\n• Cambia de tamaño con la misma animación que dentro de Discord.",
+    "en": "• The island outside Discord is now the same as the one in the bar: same design, karaoke lyrics in your style, album background, game, call, channel and clock.\n• It changes size with the same animation as inside Discord.",
+    "ru": "• Остров вне Discord теперь такой же, как в панели: тот же дизайн, караоке-текст в вашем стиле, фон обложки, игра, звонок, канал и часы.\n• Меняет размер с той же анимацией, что и внутри Discord."
   },
   "files": {
     "patcher.js": {
-      "sha256": "2985bf01df056b02089f2c7af2dd7d8eb7bdd93dac227ea7dac26d1c2638e3da",
-      "size": 168176
+      "sha256": "6d2ec2d2b56e6835606f76b518968e152f560e9ab029f441cbb35af5343a6eff",
+      "size": 413763
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "a0fbe48065561e342c344dd82719f0e3f935df856935ec12e5a35ec44f080e3d",
-      "size": 2365658
+      "sha256": "ab325541153aa2a3c24775aea4d710ba41b66c0eebcab2cf72f662bf721e30b6",
+      "size": 2368752
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
