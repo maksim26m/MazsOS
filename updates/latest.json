@@ -1,23 +1,23 @@
 {
-  "version": "2.3.79",
+  "version": "2.3.80",
   "date": "2026-12-04",
   "notes": {
-    "es": "• La isla fuera de Discord es ahora la misma que la de la barra: mismo diseño, letra en karaoke con tu estilo, fondo de la portada, juego, llamada, canal y reloj.\n• Cambia de tamaño con la misma animación que dentro de Discord.",
-    "en": "• The island outside Discord is now the same as the one in the bar: same design, karaoke lyrics in your style, album background, game, call, channel and clock.\n• It changes size with the same animation as inside Discord.",
-    "ru": "• Остров вне Discord теперь такой же, как в панели: тот же дизайн, караоке-текст в вашем стиле, фон обложки, игра, звонок, канал и часы.\n• Меняет размер с той же анимацией, что и внутри Discord."
+    "es": "• La isla de fuera sale por defecto en el sitio y tamaño exactos de la de Discord\n• Al pasar el ratón se abre como en Discord: música, llamada, temporizador y chats\n• Botón nuevo (lápiz): muévela como una ventana y estírala desde las esquinas",
+    "en": "• The outside island starts at the exact spot and size of the one in Discord\n• Hovering it opens it like in Discord: music, call, timer and chats\n• New pencil button: move it like a window and stretch it from the corners",
+    "ru": "• Остров вне Discord по умолчанию стоит точно там же и того же размера, что и в Discord\n• При наведении открывается как в Discord: музыка, звонок, таймер и чаты\n• Новая кнопка-карандаш: двигайте его как окно и растягивайте за углы"
   },
   "files": {
     "patcher.js": {
-      "sha256": "6d2ec2d2b56e6835606f76b518968e152f560e9ab029f441cbb35af5343a6eff",
-      "size": 413763
+      "sha256": "18898565e27f5ee16309c07ca07d35f5794e0f8bb508ad27442a850ef5f597ac",
+      "size": 427210
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "ab325541153aa2a3c24775aea4d710ba41b66c0eebcab2cf72f662bf721e30b6",
-      "size": 2368752
+      "sha256": "6ec7eb370fdc0ef3ca92781a9205a0e6678845ffec4d5e93e9601ed62b29151c",
+      "size": 2370747
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
