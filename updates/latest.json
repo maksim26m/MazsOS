@@ -1,23 +1,23 @@
 {
-  "version": "2.3.74",
+  "version": "2.3.75",
   "date": "2026-12-04",
   "notes": {
-    "es": "• Arreglado: no se podía mover la ventana de Discord arrastrando la barra de arriba.",
-    "en": "• Fixed: the Discord window couldn't be moved by dragging the top bar.",
-    "ru": "• Исправлено: окно Discord нельзя было перетащить за верхнюю панель."
+    "es": "• «Instalar extensión» de Spotify ahora lo hace todo: si falta Spicetify, MazsOS lo instala desde su página oficial y luego pone la extensión. Si tu Spotify es el de la Microsoft Store, te avisa.",
+    "en": "• Spotify's «Install extension» now does everything: if Spicetify is missing, MazsOS installs it from its official page, then adds the extension. If your Spotify is the Microsoft Store one, it tells you.",
+    "ru": "• «Установить расширение» для Spotify теперь делает всё само: если Spicetify нет, MazsOS установит его с официальной страницы, а затем расширение. Если у вас Spotify из Microsoft Store, вы получите предупреждение."
   },
   "files": {
     "patcher.js": {
-      "sha256": "a20e157a4de1b2ea71e430c3fecfe74d188c27f801f44a3dad14324639d92c94",
-      "size": 127847
+      "sha256": "ba2cf4c36507a38bea424ab55e4d58d4f04dd8b6202bb15631c9bd249ef0210b",
+      "size": 135596
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "16ba6169e55576229ae1b9da7ea43f090998e540643f853ca5fe1caf3f543958",
-      "size": 2351183
+      "sha256": "084e0758e53a8606ac8cb7601126e36d4359d9c3ec781418b215dc26c09b9328",
+      "size": 2351193
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
