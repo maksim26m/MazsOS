@@ -1,14 +1,14 @@
 {
-  "version": "2.3.75",
+  "version": "2.3.76",
   "date": "2026-12-04",
   "notes": {
-    "es": "• «Instalar extensión» de Spotify ahora lo hace todo: si falta Spicetify, MazsOS lo instala desde su página oficial y luego pone la extensión. Si tu Spotify es el de la Microsoft Store, te avisa.",
-    "en": "• Spotify's «Install extension» now does everything: if Spicetify is missing, MazsOS installs it from its official page, then adds the extension. If your Spotify is the Microsoft Store one, it tells you.",
-    "ru": "• «Установить расширение» для Spotify теперь делает всё само: если Spicetify нет, MazsOS установит его с официальной страницы, а затем расширение. Если у вас Spotify из Microsoft Store, вы получите предупреждение."
+    "es": "• Usa mucha menos memoria (RAM): las vistas previas de Wallpaper Engine tienen límite y se liberan al cerrar Fondos.\n• Caché de fondos: como mucho 2 recientes y 120 MB (antes 4 y 350 MB).\n• Con Discord minimizado unos minutos, suelta lo que no esté en pantalla.\n• El análisis de rendimiento dice cuánta memoria usa cada parte y avisa si la RAM del PC está casi llena.",
+    "en": "• Uses much less memory (RAM): Wallpaper Engine previews are capped and freed when Wallpapers closes.\n• Wallpaper cache: at most 2 recent and 120 MB (was 4 and 350 MB).\n• With Discord minimized for a few minutes, it frees what is not on screen.\n• The performance check shows the memory of each part and warns when the PC's RAM is almost full.",
+    "ru": "• Гораздо меньше памяти (ОЗУ): превью Wallpaper Engine ограничены и освобождаются при закрытии «Обоев».\n• Кэш обоев: не больше 2 последних и 120 МБ (было 4 и 350 МБ).\n• Если Discord свёрнут несколько минут, освобождается всё, что не на экране.\n• Анализ производительности показывает память каждой части и предупреждает, если ОЗУ почти заполнена."
   },
   "files": {
     "patcher.js": {
-      "sha256": "ba2cf4c36507a38bea424ab55e4d58d4f04dd8b6202bb15631c9bd249ef0210b",
+      "sha256": "9d81c4d47e6cc36844a38c8104f51da07640e57c2eb9ff0e41b2ff1d9eb359b1",
       "size": 135596
     },
     "preload.js": {
@@ -16,8 +16,8 @@
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "084e0758e53a8606ac8cb7601126e36d4359d9c3ec781418b215dc26c09b9328",
-      "size": 2351193
+      "sha256": "0cf4e65f877bfa4c1758069ec3e8e0228af23b15abace3e834b9496c0a81ab11",
+      "size": 2353866
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
