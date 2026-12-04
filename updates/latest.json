@@ -1,23 +1,23 @@
 {
-  "version": "2.3.81",
+  "version": "2.3.82",
   "date": "2026-12-04",
   "notes": {
-    "es": "• Arreglado: con la isla fuera de Discord, a veces no funcionaban los clics (micro, compartir pantalla...)\n• La isla de fuera solo coge el ratón justo encima de ella; en lo demás los clics pasan siempre\n• Mover o estirar la isla ya no se queda enganchado si sueltas fuera",
-    "en": "• Fixed: with the outside island on, clicks sometimes didn't work (mic, screen share...)\n• The outside island only takes the mouse right on top of it; everywhere else clicks always go through\n• Moving or stretching the island no longer gets stuck if you let go outside it",
-    "ru": "• Исправлено: с островом вне Discord иногда не работали клики (микрофон, демонстрация экрана...)\n• Остров вне Discord берёт мышь только прямо над собой; в остальных местах клики всегда проходят\n• Перемещение и растягивание острова больше не залипает, если отпустить кнопку снаружи"
+    "es": "• Arreglado: los botones (micro, compartir pantalla...) no iban al pulsar en el centro\n• Solo los huecos vacíos de la barra de arriba mueven la ventana; todo lo demás se puede pulsar",
+    "en": "• Fixed: buttons (mic, screen share...) didn't work when clicked in the middle\n• Only the empty parts of the top bar move the window; everything else can be clicked",
+    "ru": "• Исправлено: кнопки (микрофон, демонстрация экрана...) не нажимались по центру\n• Окно двигают только пустые места верхней панели; всё остальное нажимается"
   },
   "files": {
     "patcher.js": {
-      "sha256": "1bc24820b72ca0b5ff78ede048ac43b32502892490b89ff3835c7441f27b5099",
-      "size": 427350
+      "sha256": "6136ca1b010275e983a2890a342d9d983065acce5effe9a50097fcbf646aa962",
+      "size": 428258
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "1c22fd05967057c91f5c0da0ab53eead48cfa7e2b1a3e61479ecc3dfc270b3be",
-      "size": 2370747
+      "sha256": "03f380182e5f25c027c9d4ab7ce0924fb4d120175ba0b7d24b413fc5de24f1a5",
+      "size": 2371821
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
