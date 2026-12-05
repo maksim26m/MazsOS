@@ -1,23 +1,23 @@
 {
-  "version": "2.3.84",
+  "version": "2.3.85",
   "date": "2026-12-05",
   "notes": {
-    "es": "• Isla fuera de Discord: ya no sale doble\n• Ya no se mete demasiado arriba con Discord maximizado\n• El botón de editar (lápiz) ya funciona: arrastra desde donde pulsaste",
-    "en": "• Island outside Discord: no more double island\n• It no longer sits too high with Discord maximised\n• The edit (pencil) button works: drag from where you clicked",
-    "ru": "• Остров вне Discord: больше не двоится\n• Больше не уходит слишком высоко при развёрнутом Discord\n• Кнопка редактирования (карандаш) работает: тяните с того места, где нажали"
+    "es": "• Nueva opción «Separación del borde (OLED)»: la isla baja unos píxeles para que las pantallas OLED no la recorten",
+    "en": "• New option “Distance from the edge (OLED)”: the island moves down a few pixels so OLED screens never cut it",
+    "ru": "• Новая настройка «Отступ от края (OLED)»: остров опускается на пару пикселей, чтобы OLED-экран его не обрезал"
   },
   "files": {
     "patcher.js": {
-      "sha256": "9a37ca67ef1a25e3632dcca90410f1394380a9f747ff34be30f78be50c2c687e",
-      "size": 430134
+      "sha256": "57cee1455e5add0385b1269ee3b9075f1b5b234e300f6a4ea3b25ab6e20b1052",
+      "size": 430382
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "c26f8a79295c14df6d8ab9ba5b6a2763e849396cbe7e1a61e0d2e42a2a8e5104",
-      "size": 2419139
+      "sha256": "54d46518fe510e389fb817e0d724f3e4634f5ee4aab743efe52e7e52c3546ff4",
+      "size": 2420883
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
