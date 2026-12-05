@@ -1,23 +1,23 @@
 {
-  "version": "2.3.85",
+  "version": "2.3.86",
   "date": "2026-12-05",
   "notes": {
-    "es": "• Nueva opción «Separación del borde (OLED)»: la isla baja unos píxeles para que las pantallas OLED no la recorten",
-    "en": "• New option “Distance from the edge (OLED)”: the island moves down a few pixels so OLED screens never cut it",
-    "ru": "• Новая настройка «Отступ от края (OLED)»: остров опускается на пару пикселей, чтобы OLED-экран его не обрезал"
+    "es": "• Isla fuera de Discord: el lápiz y los botones del panel ya responden al clic en Windows\n• Nuevo botón «Ocultar» al editar: la desactiva (se vuelve a activar en Ajustes)",
+    "en": "• Island outside Discord: the pencil and the panel's buttons now respond to clicks on Windows\n• New “Hide” button while editing: turns it off (turn it back on in Settings)",
+    "ru": "• Остров вне Discord: карандаш и кнопки панели теперь реагируют на клики в Windows\n• Новая кнопка «Скрыть» при редактировании: выключает его (включить снова — в Настройках)"
   },
   "files": {
     "patcher.js": {
-      "sha256": "57cee1455e5add0385b1269ee3b9075f1b5b234e300f6a4ea3b25ab6e20b1052",
-      "size": 430382
+      "sha256": "4e3126377e2bc67766f45b1ad3be00be4bfdb4f2c758a5c48b6a96e7983525f5",
+      "size": 432542
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "54d46518fe510e389fb817e0d724f3e4634f5ee4aab743efe52e7e52c3546ff4",
-      "size": 2420883
+      "sha256": "295113d2e756f8a2c5fa1327403685fcc8f2c0e2cafce2603ef722995fdabcba",
+      "size": 2421837
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
