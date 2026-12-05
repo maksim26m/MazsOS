@@ -1,23 +1,23 @@
 {
-  "version": "2.3.83",
-  "date": "2026-12-04",
+  "version": "2.3.84",
+  "date": "2026-12-05",
   "notes": {
-    "es": "• Buscador mucho más listo: opciones de MazsOS, ajustes de Discord y plugins de Vencord\n• Palabras en cualquier orden, en 3 idiomas, sinónimos y pequeñas faltas\n• Al elegir una opción se abre en su sitio y brilla\n• Las ventanas vuelven a su tamaño al poner Discord en grande otra vez",
-    "en": "• Much smarter search: MazsOS options, Discord settings and Vencord plugins\n• Words in any order, 3 languages, synonyms and small typos\n• Picking an option opens it in place and makes it glow\n• Windows go back to their size when Discord is big again",
-    "ru": "• Гораздо более умный поиск: настройки MazsOS, Discord и плагины Vencord\n• Слова в любом порядке, 3 языка, синонимы и мелкие опечатки\n• Выбранная настройка открывается на месте и подсвечивается\n• Окна возвращают свой размер, когда Discord снова большой"
+    "es": "• Isla fuera de Discord: ya no sale doble\n• Ya no se mete demasiado arriba con Discord maximizado\n• El botón de editar (lápiz) ya funciona: arrastra desde donde pulsaste",
+    "en": "• Island outside Discord: no more double island\n• It no longer sits too high with Discord maximised\n• The edit (pencil) button works: drag from where you clicked",
+    "ru": "• Остров вне Discord: больше не двоится\n• Больше не уходит слишком высоко при развёрнутом Discord\n• Кнопка редактирования (карандаш) работает: тяните с того места, где нажали"
   },
   "files": {
     "patcher.js": {
-      "sha256": "87b2c43cd8c168b7641e31cac772810477aa870192a955a0cf0c944da3ad7f2e",
-      "size": 429047
+      "sha256": "9a37ca67ef1a25e3632dcca90410f1394380a9f747ff34be30f78be50c2c687e",
+      "size": 430134
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "7a422f8f5d2c3953b017843fb6b84518cfc289b806b0cfa56721c741c072a0dd",
-      "size": 2418424
+      "sha256": "c26f8a79295c14df6d8ab9ba5b6a2763e849396cbe7e1a61e0d2e42a2a8e5104",
+      "size": 2419139
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
