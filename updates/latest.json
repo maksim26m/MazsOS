@@ -1,23 +1,23 @@
 {
-  "version": "2.3.86",
-  "date": "2026-12-05",
+  "version": "2.3.87",
+  "date": "2026-12-07",
   "notes": {
-    "es": "• Isla fuera de Discord: el lápiz y los botones del panel ya responden al clic en Windows\n• Nuevo botón «Ocultar» al editar: la desactiva (se vuelve a activar en Ajustes)",
-    "en": "• Island outside Discord: the pencil and the panel's buttons now respond to clicks on Windows\n• New “Hide” button while editing: turns it off (turn it back on in Settings)",
-    "ru": "• Остров вне Discord: карандаш и кнопки панели теперь реагируют на клики в Windows\n• Новая кнопка «Скрыть» при редактировании: выключает его (включить снова — в Настройках)"
+    "es": "Directos en pantalla completa fluidos: el fondo ya no se pone negro al entrar ni se queda cargando al salir. Mientras ves el directo, el fondo descansa para que vaya todo suave, y sigue al instante al salir.",
+    "en": "Smooth full-screen streams: the background no longer turns black when entering or keeps loading when leaving. While you watch, the wallpaper rests so everything stays smooth, and it's back instantly when you leave.",
+    "ru": "Плавные трансляции на весь экран: фон больше не становится чёрным при входе и не загружается заново при выходе. Пока вы смотрите, обои отдыхают, чтобы всё шло плавно, и сразу возвращаются при выходе."
   },
   "files": {
     "patcher.js": {
-      "sha256": "4e3126377e2bc67766f45b1ad3be00be4bfdb4f2c758a5c48b6a96e7983525f5",
-      "size": 432542
+      "sha256": "a6cdeacedd3846dd1aa270bec9d3bc1bfa23e3a2e5686babe070b96ff157a4b7",
+      "size": 432770
     },
     "preload.js": {
       "sha256": "725a630108f98a4774fd5793cc559c53b8905acc5c4e62e58ba35ed6affeb955",
       "size": 2474
     },
     "renderer.js": {
-      "sha256": "295113d2e756f8a2c5fa1327403685fcc8f2c0e2cafce2603ef722995fdabcba",
-      "size": 2421837
+      "sha256": "39425389ac08040d75081e1753769ee080232ece5bb017309cc654cdf26c65fd",
+      "size": 2423584
     },
     "renderer.css": {
       "sha256": "ab62f54de686051d40bbf9a5fdaf88a613d77e89654c69fdbb8ce3b8a89c3459",
